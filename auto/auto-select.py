@@ -64,7 +64,7 @@ class AutoPresser:
                 kb.release('r')
                 print("[按下r]")
                 time.sleep(0.2)
-            if round_no % 50 == 0:
+            if round_no % 30 == 0:
                 ms.click(mouse.Button.left)
                 print("按下鼠标左键")
                 time.sleep(0.2)
